@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pesticides | Aajit Krushi Seva Kendra</title>
+<link rel="stylesheet" href="./asset/css/pesticide.css">
+<script src="./asset/js/pesticide.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>🌾 Aajit Krushi Seva Kendra 🌾</h1>
+  <p>Green Farming, Smart Living | हरित शेती, समृद्ध जीवन</p>
+</header>
+
+<nav class="navbar">
+  <div class="nav-center">
+    <a href="./home.html">Home</a>
+    <a href="./about.html">About</a>
+    <a href="./product.html">Products</a>
+    <a href="./services.html">Services</a>
+    <a href="./contact.html">Contact</a>
+  </div>
+  <div class="nav-right">
+    <a href="./login.html" class="btn-login">Login</a>
+    <a href="./signup.html" class="btn-signup">Sign Up</a>
+  </div>
+</nav>
+
+<div class="seed">
+  <h1>🧪 Pesticides / कीटकनाशके</h1>
+  <p>Protect crops from insects & diseases</p>
+</div>
+
+<section class="products">
+
+  <div class="card">
+    <img src="./asset/img/insecticide.png">
+    <h3>Insecticide / कीटकनाशक</h3>
+    <p>₹220 / bottle</p>
+    <button onclick="addToCart('Insecticide',220)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="./asset/img/fungicide.png">
+    <h3>Fungicide / बुरशीनाशक</h3>
+    <p>₹260 / bottle</p>
+    <button onclick="addToCart('Fungicide',260)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="./asset/img/herbicide.png">
+    <h3>Herbicide / तणनाशक</h3>
+    <p>₹300 / bottle</p>
+    <button onclick="addToCart('Herbicide',300)">Add to Cart</button>
+  </div>
+
+</section>
+
+<div id="cart">
+  <h3>🛒 Your Cart / तुमची खरेदी</h3>
+  <ul id="cart-items"></ul>
+  <h4 id="total">Total: ₹0</h4>
+  <button class="btn" onclick="checkout()">Checkout</button>
+</div>
+
+<footer>
+  <p>📍 Location: Nanded, Maharashtra | 📞 Contact: +91 9876543210</p>
+  <p>© 2025 Aajit Krushi Seva Kendra</p>
+</footer>
+
+</body>
+</html>

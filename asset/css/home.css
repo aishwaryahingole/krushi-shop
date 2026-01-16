@@ -1,0 +1,167 @@
+body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #f0f9f0;
+      color: #2e4600;
+    }
+
+    header {
+      background-color: #4caf50;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+  .navbar {
+  background-color: #388e3c;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;   
+  position: relative;
+}
+
+/* CENTER MENU */
+.nav-center {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-center a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 0;
+}
+
+.nav-center a:hover {
+  text-decoration: underline;
+}
+
+/* RIGHT BUTTONS */
+.nav-right {
+  position: absolute;      
+  right: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.btn-login {
+  color: white;
+  border: 1px solid white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.btn-login:hover {
+  background: white;
+  color: #388e3c;
+}
+
+.btn-signup {
+  background: white;
+  color: #388e3c;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn-signup:hover {
+  background: #c8e6c9;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+  }
+
+  .nav-right {
+    position: static;
+    margin-top: 10px;
+  }
+
+  .nav-center {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+
+    .hero {
+      background-image: url(./asset/img/hero.png);
+      background-size: cover;
+      background-position: center;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(119, 110, 110, 0.6);
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      color: #13ed1e;
+    }
+
+    .hero p {
+      font-size: 1.5rem;
+       color: #13ed1e;
+    }
+
+    .btn {
+      background-color: #fff;
+      color: #2e7d32;
+      padding: 10px 20px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #c8e6c9;
+    }
+
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      width: 250px;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
